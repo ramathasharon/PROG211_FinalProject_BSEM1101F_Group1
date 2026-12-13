@@ -11,7 +11,8 @@ It is built to feel like a real government digital service: a proper sign-in,
 role-based access, an interactive dashboard, light and dark mode, and clear
 messages instead of database jargon.
 
-![Dashboard](screenshots/04_dashboard.png)
+![Dashboard](<img width="1440" height="900" alt="05_dashboard_dark" src="https://github.com/user-attachments/assets/f158d905-f12b-4383-9c2f-5ccbebef8fae" />
+
 
 ## What the app can do
 
