@@ -223,4 +223,4 @@ and where more work would be needed for a real deployment.
 **Shared by all five members:** testing the application, writing the group reports in `docs/`,
 preparing the presentation, and being able to run queries and explain every part of the system.
 
-Lecturer: Amandus Benjamin Coker (added as a repository collaborator).
+Lecturer: Mr. Amadu Kamara
