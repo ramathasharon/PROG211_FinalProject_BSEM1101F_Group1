@@ -27,8 +27,10 @@ messages instead of database jargon.
 - Five wrong passwords lock the account for five minutes. Passwords are stored only as a
   salted **PBKDF2-SHA256** hash. The app signs you out after **15 minutes of inactivity**.
 
-![First administrator setup](screenshots/01_first_administrator_setup.png)
-![Helpful error and show password](screenshots/02_login_helpful_error.png)
+![First administrator setup]<img width="1180" height="760" alt="01_first_administrator_setup" src="https://github.com/user-attachments/assets/7ac5463b-eca8-47a6-8323-65831ccb66e5" />
+
+![Helpful error and show password]<img width="1180" height="760" alt="02_login_helpful_error" src="https://github.com/user-attachments/assets/9c0a3123-75dc-464f-a270-c10871101edd" />
+
 
 ### 2. Interactive dashboard
 - **Welcome** message that adapts to the time of day and your role.
@@ -59,7 +61,8 @@ Pages and buttons a role may not use are hidden, and every action is checked aga
 hidden button cannot be bypassed. Every change is recorded in the audit trail **with the username**
 (by a database trigger when connected to PostgreSQL).
 
-![User management](screenshots/07_user_management_roles.png)
+![User management]<img width="1440" height="900" alt="07_user_management_roles" src="https://github.com/user-attachments/assets/7e47e0ff-a2bc-4d4b-bafb-9a4246c41f55" />
+
 
 ### 4. Better everyday experience
 - **Light and dark mode** (button in the header; remembers your choice, starts with your
@@ -77,10 +80,14 @@ hidden button cannot be bypassed. Every change is recorded in the audit trail **
 - **Plain-English errors**: a refused entry (bad phone number, duplicate ID, ...) is explained in a
   sentence instead of showing database text.
 
-![Permits in dark mode](screenshots/06_permits_dark.png)
-![Empty state](screenshots/08_empty_state.png)
-![Confirm before delete](screenshots/10_confirm_delete.png)
-![Auditor sees read-only](screenshots/11_auditor_read_only.png)
+![Permits in dark mode]<img width="1440" height="900" alt="06_permits_dark" src="https://github.com/user-attachments/assets/172210c2-77cb-4ea9-8768-8aca1f34dd6d" />
+
+![Empty state]<img width="1440" height="900" alt="08_empty_state" src="https://github.com/user-attachments/assets/511545ec-f94f-4d99-8a54-2a3489f412a0" />
+
+![Confirm before delete]<img width="440" height="273" alt="10_confirm_delete" src="https://github.com/user-attachments/assets/c2712856-9039-4bbe-bda8-565ad43884d7" />
+
+![Auditor sees read-only]<img width="1440" height="900" alt="11_auditor_read_only" src="https://github.com/user-attachments/assets/b02095fb-3b8a-40ab-b2e4-bc4c5de9e759" />
+
 
 ## Requirements
 - Python 3.10 or newer
