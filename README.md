@@ -218,8 +218,7 @@ and where more work would be needed for a real deployment.
 | Marian Nyandebo| 905005859 | **Database design.** Physical model and ER diagram, normalisation (1NF to 3NF), tables, keys and constraints (`db/sql/01_tables.sql`), reference and sample data, data dictionary (`db/docs/`). |
 | Joseph Kambay | 905005951 | **Database logic and security.** Triggers, functions and stored procedures, views, indexes and the index performance test, roles and permissions (`db/sql/03` to `06`, `08`), SQL test suite (`db/tests/`), transaction demos. |
 | Gleekan David Williams | 905005907 | **Object-oriented domain model.** `Record`, `Auditable`, `Applicant`, `Permit` and its three subclasses, `LicensingOffice`, `PermitRegistry`, custom exceptions (`models.py`), model unit tests (`tests.py`). |
-| Marian Kargbo | 905005052
-| **Users, GUI and persistence.** Accounts, roles and sessions (`auth.py`), PyQt6 interface (`gui.py`, `login.py`, `mainwindow.py`, `users_page.py`, `widgets.py`, `theme.py`), database layer (`database.py`), screen tests (`tests_gui.py`), screenshots and live demo. |
+| Marian Kargbo | 905005052| **Users, GUI and persistence.** Accounts, roles and sessions (`auth.py`), PyQt6 interface (`gui.py`, `login.py`, `mainwindow.py`, `users_page.py`, `widgets.py`, `theme.py`), database layer (`database.py`), screen tests (`tests_gui.py`), screenshots and live demo. |
 
 **Shared by all five members:** testing the application, writing the group reports in `docs/`,
 preparing the presentation, and being able to run queries and explain every part of the system.
