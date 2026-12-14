@@ -224,3 +224,16 @@ and where more work would be needed for a real deployment.
 preparing the presentation, and being able to run queries and explain every part of the system.
 
 Lecturer: Mr. Amadu Kamara
+
+
+---
+
+## License
+
+This project is licensed under the **MIT License**.
+
+You are free to use, copy, modify, merge, publish, distribute, sublicense and/or sell copies of this software, subject to the conditions of the MIT License.
+
+See the [LICENSE](LICENSE) file for the complete license terms.
+
+Copyright (c) 2026 Permit Hub Development Team.
